@@ -1,0 +1,65 @@
+const Map<String, dynamic> dynamicFormJson = {
+  "formName": "CustomerApplicationForm",
+  "fields": [
+    {
+      "key": "firstName",
+      "label": "First Name",
+      "type": "text",
+      "required": true,
+      "maxLength": 50,
+    },
+    {
+      "key": "lastName",
+      "label": "Last Name",
+      "type": "text",
+      "required": true,
+      "maxLength": 50,
+    },
+    {
+      "key": "mobileNumber",
+      "label": "Mobile Number",
+      "type": "number",
+      "required": true,
+      "maxLength": 10,
+    },
+    {
+      "key": "email",
+      "label": "Email Address",
+      "type": "email",
+      "required": true,
+    },
+    {"key": "dob", "label": "Date of Birth", "type": "date", "required": true},
+    {
+      "key": "gender",
+      "label": "Gender",
+      "type": "dropdown",
+      "required": true,
+      "options": ["Male", "Female", "Other"],
+    },
+    {
+      "key": "employmentType",
+      "label": "Employment Type",
+      "type": "dropdown",
+      "required": true,
+      "options": ["Salaried", "Self Employed"],
+    },
+    {
+      "key": "annualIncome",
+      "label": "Annual Income",
+      "type": "number",
+      "required": true,
+    },
+    {
+      "key": "termsAccepted",
+      "label": "Accept Terms & Conditions",
+      "type": "checkbox",
+      "required": true,
+    },
+    {
+      "key": "newsletter",
+      "label": "Subscribe to Newsletter",
+      "type": "checkbox",
+      "required": false,
+    },
+  ],
+};
